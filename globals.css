@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+:root { color-scheme: dark; }
+* { box-sizing: border-box; }
+body { margin: 0; background: #08111f; color: #eef3fb; font-family: Arial, Helvetica, sans-serif; }
+button, input { font: inherit; }
+.panel { background: #101d30; border: 1px solid #243650; border-radius: 16px; }
+.muted { color: #9aabc1; }
